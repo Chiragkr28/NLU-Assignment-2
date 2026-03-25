@@ -1,0 +1,7 @@
+torch
+beautifulsoup4
+nltk
+matplotlib
+wordcloud
+scikit-learn
+numpy
